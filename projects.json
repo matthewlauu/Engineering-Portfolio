@@ -24,6 +24,14 @@
         "text": "Keyboard control worked in bench testing. The next step is checking printed joint fit and range of motion before integrating the full hand."
       },
       {
+        "label": "From keyboard to fingertip",
+        "text": "A keystroke selects a finger, and the ESP32-S3 sends a position command to its servo. As the horn turns, the pushrod moves the finger through its joints. That chain makes a small clearance at a printed pivot important: too little room can cause binding, while excess clearance lets the fingertip move sideways before it follows the servo."
+      },
+      {
+        "label": "Separating electrical and mechanical tests",
+        "text": "I tested keyboard commands and servo motion on the bench before assembling the printed hand. That gave me a way to check the controller independently. During fit-up, I can use the same commands to compare how a joint moves unloaded and with its linkage attached. The next checks are clearance, usable travel, and repeatability across the five fingers."
+      },
+      {
         "label": "CAD reference",
         "link": {
           "url": "https://github.com/XaviCanoFerrer/Grasp_Bionic_Hand",
@@ -72,6 +80,14 @@
         "text": "The leg redesign reduced weight by 15%. At the time of the review, the full-scale prototype leg design was complete in CAD and manufacturing was the next step, pending parts. Walking and flight remained system-level goals."
       },
       {
+        "label": "Working around the belt path",
+        "text": "The leg had to fold through its range of motion with the drive hardware installed. A belt path that looked clear in one position could interfere with the tibia as the leg moved. Idler pulleys redirected the belt around that region, and slots in the mounts gave the team a way to set belt tension after assembly."
+      },
+      {
+        "label": "What the weight reduction represents",
+        "text": "A flying quadruped has to carry its walking hardware in the air, so reducing mass in the legs contributes to both sides of the concept. I worked on hardware reduction and pocketing in Fusion 360 as part of the mechanical team. The 15% reduction applies to the leg redesign. The smaller printed assembly and the full-scale CAD model represent different prototype stages. the spring review documents where physical testing had reached."
+      },
+      {
         "label": "Project Review",
         "link": {
           "text": "View the Spring 2025 mid-semester review (PDF)",
@@ -81,12 +97,6 @@
       }
     ],
     "gallery": [
-      {
-        "title": "Leg assembly CAD",
-        "caption": "Full leg assembly modeled in Fusion 360.",
-        "src": "dogcopter-1.png",
-        "alt": "CAD render of the DogCopter leg assembly"
-      },
       {
         "title": "Full-scale prototype leg",
         "caption": "The spring design review specifies an approximately 40 cm extended leg.",
@@ -124,6 +134,14 @@
       {
         "label": "Results",
         "text": "The equalizer stage measured 8.9–10.5 mV RMS at minimum gain and 98.5–102.2 mV RMS at maximum gain. The low-pass and midrange cutoffs met their targets. The high-pass cutoff was 3,548 Hz, 28 Hz above the upper tolerance limit."
+      },
+      {
+        "label": "Following the audio signal",
+        "text": "The circuit takes a single audio input and sends it through three parallel filter paths. Each path has its own gain adjustment, so turning the bass control changes the contribution of the low-frequency signal at the summing amplifier. After the bands are recombined, the LM386 supplies the output stage that drives the speaker. This layout let us probe individual stages before listening to the complete circuit."
+      },
+      {
+        "label": "Comparing measurements with playback",
+        "text": "We checked the gain controls at 100 Hz, 1 kHz, and 10 kHz to sample the three bands, then used frequency sweeps to locate the filter boundaries. The high-pass result was the closest call: 3,548 Hz put it 28 Hz above the upper tolerance limit. The listening demonstration shows the assembled circuit playing music, while the report gives the measurements behind our assessment."
       },
       {
         "label": "Project Report",
@@ -170,6 +188,14 @@
         "text": "The prototype uses a wheeled tubular frame with telescoping members, adjustment holes, a fabric sling, and straps. The CAD model shows how the frame can be adjusted during fitting."
       },
       {
+        "label": "Translating Bear’s routine into a design goal",
+        "text": "Bear’s owner described a specific obstacle: he could move around on grass but hesitated when the route home crossed the driveway or garage floor. Grip socks were difficult to keep on. With no residual hind limb for a conventional socket, our team explored how a cart could support his rear body while leaving his remaining legs room to move."
+      },
+      {
+        "label": "Adjustability and fitting",
+        "text": "I helped develop the rear-support concept and used KIRI Engine scans to inform the fit. In the frame model, nested tubes and rows of holes provide discrete adjustment positions. In the assembled cart, the fabric sling spans the rails and the straps allow its position to be adjusted separately from the frame. The photos document the prototype. a fitting with Bear would be needed to evaluate support, clearance, and his willingness to use it."
+      },
+      {
         "label": "About the club",
         "link": {
           "text": "Purdue Prosthetics Club",
@@ -183,12 +209,6 @@
       }
     ],
     "gallery": [
-      {
-        "title": "Assembled mobility cart",
-        "caption": "The wheeled prototype combines a tubular frame, a fabric sling, and adjustable straps.",
-        "src": "purdue-1.png",
-        "alt": "Assembled mobility cart"
-      },
       {
         "title": "Adjustable frame CAD",
         "caption": "Telescoping members and indexed holes allow the frame geometry to be adjusted for fit.",
