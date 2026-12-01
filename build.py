@@ -6,7 +6,7 @@ from pathlib import Path
 root = Path(__file__).resolve().parent
 projects = json.loads((root / 'projects.json').read_text())
 linkedin = 'https://www.linkedin.com/in/matthew-lauu/'
-resume = 'assets/matthew-lau-resume.pdf'
+resume = 'matthew-lau-resume.pdf'
 
 
 def page(title, description, content, prefix='', active=''):
@@ -36,7 +36,7 @@ def page(title, description, content, prefix='', active=''):
 </div></header>
 <main id="main">{content}</main>
 <footer class="foot"><div class="wrap bar"><span>Matthew Lau</span>
-<a href="{linkedin}">LinkedIn ↗</a></div></footer>
+<a href="{linkedin}" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></footer>
 </body>
 </html>'''
 
@@ -53,7 +53,7 @@ def asset_url(url, prefix):
 
 def card(p):
     slug, title = escape(p['slug']), escape(p['title'])
-    return f'''<article class="card"><a href="projects/{slug}.html">
+    return f'''<article class="card"><a href="{slug}.html">
 <img src="{escape(p['cover'])}" alt="" loading="lazy">
 <div class="card-text"><p class="meta">{escape(p['category'])}</p>
 <h3>{title} <span aria-hidden="true">↗</span></h3>
@@ -63,11 +63,11 @@ def card(p):
 def gallery_item(item):
     title = escape(item['title'])
     if 'video' in item:
-        video = asset_url(item['video'], '../')
-        poster = asset_url(item['poster'], '../')
+        video = asset_url(item['video'], '')
+        poster = asset_url(item['poster'], '')
         media = f'<video controls playsinline preload="none" poster="{poster}" src="{video}" aria-label="{title}"></video>'
     else:
-        url = asset_url(item['src'], '../')
+        url = asset_url(item['src'], '')
         media = f'<a href="{url}"><img src="{url}" alt="{escape(item["alt"])}" loading="lazy"></a>'
     return f'<figure>{media}<figcaption><strong>{title}</strong> {escape(item.get("caption", ""))}</figcaption></figure>'
 
@@ -75,7 +75,7 @@ def gallery_item(item):
 def section(detail):
     label = escape(detail['label'])
     if link := detail.get('link'):
-        content = f'<a href="{asset_url(link["url"], "../")}">{escape(link["text"])} ↗</a>'
+        content = f'<a href="{asset_url(link["url"], "")}">{escape(link["text"])} ↗</a>'
     else:
         content = escape(detail['text'])
     return f'<section><h2>{label}</h2><p>{content}</p></section>'
@@ -89,7 +89,7 @@ home = f'''<section class="hero"><div class="wrap">
 <h1>Matthew Lau</h1><p class="role">Mechanical Engineering</p>
 <p class="lede">{intro}</p>
 <div class="actions"><a class="button primary" href="#projects">View projects ↓</a>
-<a class="button" href="{resume}">Résumé PDF ↗</a><a class="button" href="{linkedin}">LinkedIn ↗</a></div>
+<a class="button" href="{resume}">Résumé PDF ↗</a><a class="button" href="{linkedin}" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div>
 </div></section>
 <section id="projects" class="wrap block"><h2>Selected projects</h2>
 <div class="cards">{''.join(map(card, projects))}</div></section>'''
@@ -111,15 +111,15 @@ for index, p in enumerate(projects):
     title = escape(p['title'])
     next_project = projects[(index + 1) % len(projects)]
     content = f'''<div class="wrap block">
-<a class="back" href="../index.html#projects">← All projects</a>
+<a class="back" href="index.html#projects">← All projects</a>
 <div class="project-hero"><div>
 <p class="meta">{escape(p['category'])}</p><h1>{title}</h1>
 <p class="lede">{escape(p['intro'])}</p></div>
-<img src="{asset_url(p['cover'], '../')}" alt="{title} project cover"></div>
+<img src="{asset_url(p['cover'], '')}" alt="{title} project cover"></div>
 <div class="case-grid"><div class="prose">{''.join(map(section, p['details']))}</div>
 <section class="gallery"><h2>Project media</h2>{''.join(map(gallery_item, p['gallery']))}</section>
 </div>
-<nav class="next" aria-label="Project navigation"><a href="../index.html#projects">All projects</a>
+<nav class="next" aria-label="Project navigation"><a href="index.html#projects">All projects</a>
 <a href="{escape(next_project['slug'])}.html">Next: {escape(next_project['title'])} →</a></nav>
 </div>'''
-    write(f"projects/{p['slug']}.html", page(p['title'] + ' | Matthew Lau', p['summary'], content, '../'))
+    write(f"{p['slug']}.html", page(p['title'] + ' | Matthew Lau', p['summary'], content, ''))

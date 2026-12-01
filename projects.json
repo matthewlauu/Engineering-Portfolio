@@ -4,7 +4,7 @@
     "slug": "servo-actuated-robotic-hand",
     "summary": "Adapted open-source CAD for a five-finger robotic hand with ESP32 keyboard control, keeping costs low by reusing lab electronics and 3D printing parts on campus.",
     "intro": "Over Thanksgiving break, I adapted an open-source hand for servo actuation and built an ESP32-S3 keyboard interface. Reusing my circuits lab kit and Purdue’s 3D printing resources kept new purchases to the controller and servos.",
-    "cover": "assets/servo-cover.jpg",
+    "cover": "servo-cover.jpg",
     "category": "Robotics · Mechatronics",
     "details": [
       {
@@ -42,7 +42,7 @@
       {
         "title": "ESP32-S3 wiring for keyboard control of five finger servos.",
         "caption": "",
-        "src": "assets/servo-1.png",
+        "src": "servo-1.png",
         "alt": "ESP32-S3 wiring for keyboard control of five finger servos."
       }
     ]
@@ -52,7 +52,7 @@
     "slug": "dogcopter-quadruped-leg-design",
     "summary": "I worked on the mechanical team for DogCopter, a quadruped designed to walk and fly, modeling leg components in Fusion 360 and helping reduce leg weight by 15%.",
     "intro": "On the DogCopter mechanical team, I modeled leg components for a quadruped intended to walk and fly. My work focused on reducing leg weight while preserving joint travel and drive clearance.",
-    "cover": "assets/dogcopter-cover.jpg",
+    "cover": "dogcopter-cover.jpg",
     "category": "Robotics · Mechanical design",
     "details": [
       {
@@ -76,7 +76,7 @@
         "link": {
           "text": "View the Spring 2025 mid-semester review (PDF)",
           "target": "_blank",
-          "url": "assets/dogcopter-report.pdf"
+          "url": "dogcopter-report.pdf"
         }
       }
     ],
@@ -84,19 +84,19 @@
       {
         "title": "Leg assembly CAD",
         "caption": "Full leg assembly modeled in Fusion 360.",
-        "src": "assets/dogcopter-1.png",
+        "src": "dogcopter-1.png",
         "alt": "CAD render of the DogCopter leg assembly"
       },
       {
         "title": "Full-scale prototype leg",
         "caption": "The spring design review specifies an approximately 40 cm extended leg.",
-        "src": "assets/dogcopter-2.png",
+        "src": "dogcopter-2.png",
         "alt": "Full-scale prototype leg"
       },
       {
         "title": "Belt routing and tensioning",
         "caption": "Idler pulleys redirect the belt to improve tibia clearance. Slots allow belt tension to be adjusted.",
-        "src": "assets/dogcopter-3.png",
+        "src": "dogcopter-3.png",
         "alt": "Belt routing and tensioning"
       }
     ]
@@ -106,7 +106,7 @@
     "slug": "three-band-audio-equalizer",
     "summary": "Built and bench-tested a three-band analog equalizer with independent bass, midrange, and treble controls and an 8 Ω speaker output.",
     "intro": "My lab partner and I investigated how to split a line-level audio signal into three independently adjustable bands, recombine it, and drive a speaker. We compared our measurements against the design targets.",
-    "cover": "assets/three-cover.jpg",
+    "cover": "three-cover.jpg",
     "category": "Electronics · Bench testing",
     "details": [
       {
@@ -130,7 +130,7 @@
         "link": {
           "text": "View full project report (PDF)",
           "target": "_blank",
-          "url": "assets/three-report.pdf"
+          "url": "three-report.pdf"
         }
       }
     ],
@@ -138,14 +138,14 @@
       {
         "title": "Full circuit schematic for the three-band analog audio equalizer",
         "caption": "",
-        "src": "assets/three-1.png",
+        "src": "three-1.png",
         "alt": "Full circuit schematic for the three-band analog audio equalizer"
       },
       {
         "title": "My lab partner tests our equalizer with Justin Bieber’s “Favorite Girl.”",
         "caption": "",
-        "video": "assets/three-demo.mp4",
-        "poster": "assets/three-poster.jpg"
+        "video": "three-demo.mp4",
+        "poster": "three-poster.jpg"
       }
     ]
   },
@@ -154,7 +154,7 @@
     "slug": "purdue-prosthetics-canine-mobility-cart",
     "summary": "I worked with Purdue Prosthetics to develop an adjustable rear-support cart for Bear, an Australian Shepherd who struggled to walk on smooth surfaces after losing a hind leg.",
     "intro": "Our Purdue Prosthetics team developed an adjustable rear-support cart for Bear, an Australian Shepherd who had difficulty walking on smooth surfaces after a hind-leg amputation.",
-    "cover": "assets/purdue-cover.png",
+    "cover": "purdue-cover.png",
     "category": "Assistive technology · Prototyping",
     "details": [
       {
@@ -186,19 +186,19 @@
       {
         "title": "Assembled mobility cart",
         "caption": "The wheeled prototype combines a tubular frame, a fabric sling, and adjustable straps.",
-        "src": "assets/purdue-1.png",
+        "src": "purdue-1.png",
         "alt": "Assembled mobility cart"
       },
       {
         "title": "Adjustable frame CAD",
         "caption": "Telescoping members and indexed holes allow the frame geometry to be adjusted for fit.",
-        "src": "assets/purdue-2.png",
+        "src": "purdue-2.png",
         "alt": "Adjustable frame CAD"
       },
       {
         "title": "3D-printed prototype component",
         "caption": "Close-up of a printed component from the prototyping process.",
-        "src": "assets/purdue-3.png",
+        "src": "purdue-3.png",
         "alt": "3D-printed prototype component"
       }
     ]

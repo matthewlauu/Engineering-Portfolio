@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Adapted open-source CAD for a five-finger robotic hand with ESP32 keyboard control, keeping costs low by reusing lab electronics and 3D printing parts on campus.">
+<meta name="theme-color" content="#173d32">
+<title>Servo-Actuated Robotic Hand | Matthew Lau</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap bar">
+<a class="wordmark" href="index.html">Matthew Lau</a>
+<nav aria-label="Main navigation"><a href="index.html#projects">Projects</a><a href="about.html">About</a></nav>
+</div></header>
+<main id="main"><div class="wrap block">
+<a class="back" href="index.html#projects">← All projects</a>
+<div class="project-hero"><div>
+<p class="meta">Robotics · Mechatronics</p><h1>Servo-Actuated Robotic Hand</h1>
+<p class="lede">Over Thanksgiving break, I adapted an open-source hand for servo actuation and built an ESP32-S3 keyboard interface. Reusing my circuits lab kit and Purdue’s 3D printing resources kept new purchases to the controller and servos.</p></div>
+<img src="servo-cover.jpg" alt="Servo-Actuated Robotic Hand project cover"></div>
+<div class="case-grid"><div class="prose"><section><h2>Design goal</h2><p>Develop a five-finger robotic hand on a student budget using campus fabrication resources and electronics I already had.</p></section><section><h2>Design decisions</h2><p>I adapted the open-source Grasp Bionic Hand CAD for hobby servos and pushrod linkages. I designed around printed pivots, where clearance must allow free motion while keeping side-to-side play low.</p></section><section><h2>Prototyping and testing</h2><p>I developed an ESP32-S3 keyboard interface and bench-tested servo motion. I reused lab electronics and used Purdue’s 3D printing lab, limiting new purchases to the controller and servos.</p></section><section><h2>Current status</h2><p>Keyboard control worked in bench testing. The next step is checking printed joint fit and range of motion before integrating the full hand.</p></section><section><h2>CAD reference</h2><p><a href="https://github.com/XaviCanoFerrer/Grasp_Bionic_Hand">Grasp Bionic Hand ↗</a></p></section><section><h2>Actuation reference</h2><p><a href="https://www.instructables.com/DIY-3D-Printed-Robotic-Hand-Controlled-by-Mobile-E/">DIY 3D-printed robotic hand ↗</a></p></section></div>
+<section class="gallery"><h2>Project media</h2><figure><a href="servo-1.png"><img src="servo-1.png" alt="ESP32-S3 wiring for keyboard control of five finger servos." loading="lazy"></a><figcaption><strong>ESP32-S3 wiring for keyboard control of five finger servos.</strong> </figcaption></figure></section>
+</div>
+<nav class="next" aria-label="Project navigation"><a href="index.html#projects">All projects</a>
+<a href="dogcopter-quadruped-leg-design.html">Next: DogCopter | Quadruped Leg Design →</a></nav>
+</div></main>
+<footer class="foot"><div class="wrap bar"><span>Matthew Lau</span>
+<a href="https://www.linkedin.com/in/matthew-lauu/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></footer>
+</body>
+</html>

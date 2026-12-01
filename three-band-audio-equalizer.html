@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Built and bench-tested a three-band analog equalizer with independent bass, midrange, and treble controls and an 8 Ω speaker output.">
+<meta name="theme-color" content="#173d32">
+<title>Three-Band Audio Equalizer | Matthew Lau</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap bar">
+<a class="wordmark" href="index.html">Matthew Lau</a>
+<nav aria-label="Main navigation"><a href="index.html#projects">Projects</a><a href="about.html">About</a></nav>
+</div></header>
+<main id="main"><div class="wrap block">
+<a class="back" href="index.html#projects">← All projects</a>
+<div class="project-hero"><div>
+<p class="meta">Electronics · Bench testing</p><h1>Three-Band Audio Equalizer</h1>
+<p class="lede">My lab partner and I investigated how to split a line-level audio signal into three independently adjustable bands, recombine it, and drive a speaker. We compared our measurements against the design targets.</p></div>
+<img src="three-cover.jpg" alt="Three-Band Audio Equalizer project cover"></div>
+<div class="case-grid"><div class="prose"><section><h2>Design goal</h2><p>Build an analog equalizer with independent bass, midrange, and treble adjustments and enough output to drive an 8 Ω speaker.</p></section><section><h2>Design decisions</h2><p>We split the 3.5 mm input into three frequency bands and used potentiometers to adjust their gains. A summing amplifier recombined the bands, and an LM386 drove the speaker.</p></section><section><h2>Prototyping and testing</h2><p>We ran frequency sweeps to locate filter cutoffs and bench-tested gain at 100 Hz, 1 kHz, and 10 kHz.</p></section><section><h2>Results</h2><p>The equalizer stage measured 8.9–10.5 mV RMS at minimum gain and 98.5–102.2 mV RMS at maximum gain. The low-pass and midrange cutoffs met their targets. The high-pass cutoff was 3,548 Hz, 28 Hz above the upper tolerance limit.</p></section><section><h2>Project Report</h2><p><a href="three-report.pdf">View full project report (PDF) ↗</a></p></section></div>
+<section class="gallery"><h2>Project media</h2><figure><a href="three-1.png"><img src="three-1.png" alt="Full circuit schematic for the three-band analog audio equalizer" loading="lazy"></a><figcaption><strong>Full circuit schematic for the three-band analog audio equalizer</strong> </figcaption></figure><figure><video controls playsinline preload="none" poster="three-poster.jpg" src="three-demo.mp4" aria-label="My lab partner tests our equalizer with Justin Bieber’s “Favorite Girl.”"></video><figcaption><strong>My lab partner tests our equalizer with Justin Bieber’s “Favorite Girl.”</strong> </figcaption></figure></section>
+</div>
+<nav class="next" aria-label="Project navigation"><a href="index.html#projects">All projects</a>
+<a href="purdue-prosthetics-canine-mobility-cart.html">Next: Purdue Prosthetics | Canine Mobility Cart →</a></nav>
+</div></main>
+<footer class="foot"><div class="wrap bar"><span>Matthew Lau</span>
+<a href="https://www.linkedin.com/in/matthew-lauu/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></footer>
+</body>
+</html>
