@@ -45,7 +45,7 @@ h3 { font-size: clamp(1.25rem, 2vw, 1.6rem); }
 .card-text { padding: 1.15rem; }
 .card h3 { margin: .35rem 0 .55rem; }
 .card h3 span { color: var(--green); }
-.card-text > p:last-child, figcaption { color: var(--muted); }
+.card-text > p:not(.meta), figcaption { color: var(--muted); }
 .back { display: inline-block; margin-bottom: 1.65rem; }
 .project-hero, .case-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); align-items: start; gap: clamp(1.5rem, 5vw, 3.5rem); }
 .project-hero .meta { margin-bottom: .6rem; }
@@ -87,4 +87,22 @@ figcaption { margin-top: .55rem; font-size: .91rem; }
 @media (max-width: 740px) {
   .about-layout { grid-template-columns: minmax(0, 1fr); }
   .about-photo { width: min(100%, 30rem); justify-self: center; }
+}
+
+.keywords {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+}
+.keywords li {
+  border-radius: 999px;
+  background: #e2eee6;
+  color: #244e3d;
+  padding: .22rem .68rem;
+  font-size: .78rem;
+  font-weight: 650;
+  line-height: 1.45;
 }

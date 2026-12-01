@@ -51,13 +51,18 @@ def asset_url(url, prefix):
     return escape(prefix + url if not url.startswith('https://') else url)
 
 
+def keyword_pills(project):
+    labels = ''.join(f'<li>{escape(word)}</li>' for word in project.get('keywords', [])[:5])
+    return f'<ul class="keywords" aria-label="Tools and methods">{labels}</ul>' if labels else ''
+
+
 def card(p):
     slug, title = escape(p['slug']), escape(p['title'])
     return f'''<article class="card"><a href="{slug}.html">
 <img src="{escape(p['cover'])}" alt="" loading="lazy">
 <div class="card-text"><p class="meta">{escape(p['category'])}</p>
 <h3>{title} <span aria-hidden="true">↗</span></h3>
-<p>{escape(p['summary'])}</p></div></a></article>'''
+<p>{escape(p['summary'])}</p>{keyword_pills(p)}</div></a></article>'''
 
 
 def gallery_item(item):
@@ -111,7 +116,7 @@ for index, p in enumerate(projects):
 <a class="back" href="index.html#projects">← All projects</a>
 <div class="project-hero"><div>
 <p class="meta">{escape(p['category'])}</p><h1>{title}</h1>
-<p class="lede">{escape(p['intro'])}</p></div>
+<p class="lede">{escape(p['intro'])}</p>{keyword_pills(p)}</div>
 <a target="_blank" rel="noopener noreferrer" href="{escape(p['cover'])}"><img src="{escape(p['cover'])}" alt="{title} project cover"></a></div>
 <div class="case-grid"><div class="prose">{''.join(map(section, p['details']))}</div>
 <section class="gallery"><h2>Project media</h2>{''.join(map(gallery_item, p['gallery']))}</section>

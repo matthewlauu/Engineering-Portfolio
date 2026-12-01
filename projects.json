@@ -53,6 +53,13 @@
         "src": "servo-1.png",
         "alt": "ESP32-S3 wiring for keyboard control of five finger servos."
       }
+    ],
+    "keywords": [
+      "SOLIDWORKS",
+      "ESP32-S3",
+      "Servo control",
+      "Linkage design",
+      "3D printing"
     ]
   },
   {
@@ -109,6 +116,12 @@
         "src": "dogcopter-3.png",
         "alt": "Belt routing and tensioning"
       }
+    ],
+    "keywords": [
+      "Fusion 360",
+      "Belt calculations",
+      "Belt routing",
+      "Weight reduction"
     ]
   },
   {
@@ -165,6 +178,12 @@
         "video": "three-demo.mp4",
         "poster": "three-poster.jpg"
       }
+    ],
+    "keywords": [
+      "Analog filter design",
+      "Op-amps",
+      "Frequency sweeps",
+      "Gain measurement"
     ]
   },
   {
@@ -220,7 +239,19 @@
         "caption": "Close-up of a printed component from the prototyping process.",
         "src": "purdue-3.png",
         "alt": "3D-printed prototype component"
+      },
+      {
+        "src": "canine-scan-mesh.png",
+        "title": "3D scan mesh",
+        "caption": "Triangulated surface from the canine mobility cart project.",
+        "alt": "Pink triangular mesh forming a curved surface with a central opening."
       }
+    ],
+    "keywords": [
+      "Autodesk Inventor",
+      "KIRI Engine",
+      "3D scanning",
+      "3D printing"
     ]
   }
 ]
